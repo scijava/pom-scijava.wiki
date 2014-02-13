@@ -13,8 +13,7 @@ There are several steps to include a project in pom-scijava, but they
 only need to be done once. The following tutorial will guide you through
 the process.
 
-Preface
--------
+## Preface
 
 This tutorial assumes the project is a github project.
 
@@ -42,8 +41,7 @@ URL is the github url of your project.
 
 KEY_NAME is the short name you give to your deploy key (see step 2).
 
-1 - Create a deploy key
------------------
+## 1 - Create a deploy key
 
 First, as the jenkins user on dev.loci.wisc.edu, run:
 
@@ -64,8 +62,7 @@ on setting up a deploy key. Use the following settings for your deploy key:
 
 Click "Add key" and go to the next step!
 
-2 - Update Pom-SciJava
-----------------------
+## 2 - Update Pom-SciJava
 
 First make sure your SciJava-common is up to date.
 
@@ -88,8 +85,7 @@ In pom-scijava/pom.xml :
 
 Save and commit your changes.
 
-3 - Update bump-pom-scijava.sh
-------------------------------
+## 3 - Update bump-pom-scijava.sh
 
 Again in the SciJava-common repository, edit the file:
 
@@ -129,8 +125,7 @@ There are two changes to make.
 
 Save and commit your changes.
 
-4 - Update Jenkins
-------------------
+## 4 - Update Jenkins
 
 You will need someone to configure the [Bump-POM-SciJava](http://jenkins.imagej.net/view/SciJava/job/Bump-POM-SciJava/) job
 for you, if you do not have the rights to do so yourself.
