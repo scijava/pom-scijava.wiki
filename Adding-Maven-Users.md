@@ -1,4 +1,4 @@
-Adding a new user to our [[Maven]] repository allows them to do useful functions like use the [release-version.sh](https://github.com/scijava/scijava-scripts/blob/aab7cfe805638efc25615fdd7c78cedaae3c7197/release-version.sh) script. There are two phases to this process: the first by an admin of [maven.imagej.net](http://maven.imagej.net) and a second by the user.
+Adding a new user to the [ImageJ Maven repository](http://imagej.net/ImageJ_Maven_repository) allows them to do useful functions like use the [release-version.sh](https://github.com/scijava/scijava-scripts/blob/aab7cfe805638efc25615fdd7c78cedaae3c7197/release-version.sh) script. There are two phases to this process: the first by an admin of [maven.imagej.net](http://maven.imagej.net) and a second by the user.
 
 ## Admin tasks ##
 
