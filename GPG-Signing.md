@@ -17,7 +17,8 @@ NB: unfortunately, the pgp-maven-plugin is not okay for our use case: it produce
 
 ## Create gpg key ##
 
-Generate the base key (asks for name, e-mail address, comment and passphrase):
+Generate the base key.
+Choose type "(3) DSA (sign only)" with a bit size of 1024. You will also be asked for for your name, e-mail address, an optional comment and a passphrase:
 
         gpg --gen-key
 
