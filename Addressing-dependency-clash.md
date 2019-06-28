@@ -1,3 +1,5 @@
+The `pom-scijava` bill of materials, in addition to declaring versions of components in the SciJava component collection, also adds necessary exclusions, so that you shouldn't have to. If you end up needing an exclusion, it's good to post on [forum.image.sc](https://forum.image.sc/) about it to discuss whether we should add that exclusion to pom-scijava so that everyone benefits automatically, instead of stumbling over the same thing.
+
 ## Dealing with duplicate classes found by the maven enforcer
 
 This example will describe how to use eclipse to find and address duplicate classes that appear in dependencies that maven finds.
