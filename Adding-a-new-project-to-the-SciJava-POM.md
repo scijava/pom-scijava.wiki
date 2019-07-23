@@ -3,12 +3,6 @@ given pom-scijava version will be coupled with a specific version of
 that project, and by using the project.version properties, all
 consumers of pom-scijava will use only that version of the project.
 
-It also minimizes bookkeeping, as whenever we run the Jenkins
-Bump-POM-SciJava job, the version property for each project is
-automatically updated to the latest release. By having a version property,
-there is no need to go through downstream projects updating their
-dependencies - a process that only invites mistakes.
-
 There are several steps to include a project in pom-scijava, but they
 only need to be done once. The following tutorial will guide you through
 the process.
@@ -41,28 +35,7 @@ URL is the github url of your project.
 
 KEY_NAME is the short name you give to your deploy key (see step 2).
 
-## 1 - Create a deploy key
-
-First, as the jenkins user on dev.loci.wisc.edu, run:
-
-  ```
-  ~/bin/add-github-deploy-key.sh KEY_NAME
-  ```
-
-to generate a SSH public/private key pair. Copy the public key fingerprint from
-this script's output for use later.
-
-You will need to add this key in github to allow Jenkins access to your
-project. See the [github help
-page](https://help.github.com/articles/managing-deploy-keys) for instructions
-on setting up a deploy key. Use the following settings for your deploy key:
-
-* Title: Jenkins@dev.imagejdev.org
-* Key: paste the public key fingerprint you copied earlier
-
-Click "Add key" and go to the next step!
-
-## 2 - Update Pom-SciJava
+## Update Pom-SciJava
 
 First make sure your SciJava-common is up to date.
 
