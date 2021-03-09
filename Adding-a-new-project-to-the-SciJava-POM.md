@@ -33,7 +33,7 @@ clashing with other properties.
 
 URL is the github url of your project.
 
-KEY_NAME is the short name you give to your deploy key (see step 2).
+KEY_NAME is the short name you give to your deploy key (see [step 2](https://github.com/scijava/pom-scijava/wiki/Deploying-a-SciJava-project)).
 
 ## Update Pom-SciJava
 
@@ -42,18 +42,29 @@ First make sure your pom-scijava is up to date.
 In pom-scijava/pom.xml :
 
 * Manually increase the minor ```<version>``` of the pom - e.g. ```1.32``` goes to ```1.33```
-* Find the ```<properties>``` block:
+* In the ```<properties>``` block, find the position (alphabetically by PROPERTY) where your project belongs:
   * Add a comment block defining your project, e.g.
       ```
       <!-- project name - URL -->
       ```
-  * If your project's groupId is not already defined, add an entry of the form:
-    ```
-    <PROPERTY.groupId>GROUPID</PROPERTY.groupId>
-    ```
   * Add a version entry of the form:
     ```
     <PROPERTY.version>VERSION</PROPERTY.version>
     ```
+* In the ```<dependencyManagement>``` block, find the position (alphabetically by PROPERTY) where your project belongs:
+  * Add a comment block defining your project, e.g.
+      ```
+      <!-- project name - URL -->
+      ```
+  * Add a ```<dependency>``` entry of the form:
+      ```
+      <dependency>
+         <groupId>your.group.id</groupId>
+         <artifactId>your-artifact-id</artifactId>
+         <version>${PROPERTY.version}</version>
+      </dependency>
+      ```
 
 Save and commit your changes.
+
+Submit a Pull Request to merge your changes.
