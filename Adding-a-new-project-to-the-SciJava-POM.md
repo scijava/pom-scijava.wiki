@@ -37,7 +37,7 @@ KEY_NAME is the short name you give to your deploy key (see step 2).
 
 ## Update Pom-SciJava
 
-First make sure your SciJava-common is up to date.
+First make sure your pom-scijava is up to date.
 
 In pom-scijava/pom.xml :
 
